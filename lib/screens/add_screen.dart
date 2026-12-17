@@ -7,7 +7,7 @@ class AddScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Add · 66XXXXX')),
+      appBar: AppBar(title: const Text('Add · 67110916')),
       body: TextField(
         autofocus: true,
         onSubmitted: (text) {
